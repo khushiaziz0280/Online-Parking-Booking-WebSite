@@ -1,0 +1,24 @@
+.layout{display:grid; grid-template-columns: 260px 1fr; min-height:100vh}
+.sidebar{background: linear-gradient(180deg, #0b1121, #0b1020); border-right:1px solid rgba(148,163,184,.16); padding:18px}
+.brand{display:flex; align-items:center; gap:12px; margin-bottom:16px}
+.logo{width:36px; height:36px; border-radius:10px; background: conic-gradient(from 220deg, var(--accent), var(--primary)); box-shadow:0 10px 30px rgba(167,139,250,.25)}
+.brand h2{margin:0; font-size:18px}
+.nav{display:flex; flex-direction:column; gap:6px}
+.nav a{padding:10px 12px; border-radius:10px; color:var(--text); display:flex; align-items:center; gap:10px; border:1px solid transparent}
+.nav a:hover{background:#0d1327; border-color:#1e2746}
+.nav a.active{background: linear-gradient(90deg, rgba(167,139,250,.12), rgba(110,231,255,.12)); border-color:#2a355a}
+.main{display:grid; grid-template-rows: 64px 1fr}
+.topbar{display:flex; align-items:center; justify-content:space-between; padding:0 18px; border-bottom:1px solid rgba(148,163,184,.16)}
+.search input{background:#0b1220; color:var(--text); border:1px solid #1e2745; border-radius:10px; padding:10px 12px; width:260px}
+.user{display:flex; align-items:center; gap:12px}
+.avatar{width:34px; height:34px; border-radius:50%; background: linear-gradient(130deg, var(--primary), var(--accent))}
+.content{padding:18px}
+.grid{display:grid; grid-template-columns: repeat(12, 1fr); gap:16px}
+.widget{grid-column: span 3; padding:18px; border-radius:14px; background: linear-gradient(180deg, rgba(20,28,48,.8), rgba(12,18,36,.9)); border:1px solid rgba(148,163,184,.14)}
+.table{grid-column: span 12; overflow:auto; border-radius:14px; border:1px solid rgba(148,163,184,.14); background: linear-gradient(180deg, rgba(20,28,48,.7), rgba(12,18,36,.8))}
+table{width:100%; border-collapse:collapse; color:var(--text)}
+thead th{font-size:12px; text-transform:uppercase; color:var(--muted); letter-spacing:.8px; text-align:left; padding:12px; border-bottom:1px solid rgba(148,163,184,.14)}
+tbody td{padding:12px; border-bottom:1px solid rgba(148,163,184,.08)}
+.footer-note{color:var(--muted); font-size:12px; padding:10px 0}
+@media (max-width:1100px){.widget{grid-column: span 6}}
+@media (max-width:700px){.layout{grid-template-columns: 1fr} .sidebar{position:relative; height:auto} .widget{grid-column: span 12} .search input{width:160px}}
